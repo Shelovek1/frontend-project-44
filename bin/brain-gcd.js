@@ -1,4 +1,4 @@
 #!/usr/bin/env node
-import runCalcGame from '../src/games/calc.js'
+import runGcdGame from '../src/games/gcd.js'
 
-runCalcGame()
+runGcdGame()
