@@ -6,21 +6,21 @@
   "bugs": {
     "url": "https://github.com/Shelovek1/frontend-project-44/issues"
   },
+  "license": "ISC",
+  "author": "",
   "repository": {
     "type": "git",
     "url": "git+https://github.com/Shelovek1/frontend-project-44.git"
   },
-  "license": "ISC",
-  "author": "",
-  "type": "module",
   "bin": {
-    "brain-games": "bin/brain-games.js",
-    "brain-even": "bin/brain-even.js",
     "brain-calc": "bin/brain-calc.js",
+    "brain-even": "bin/brain-even.js",
+    "brain-games": "bin/brain-games.js",
     "brain-gcd": "bin/brain-gcd.js",
-    "brain-progression": "bin/brain-progression.js",
-    "brain-prime": "bin/brain-prime.js"
+    "brain-prime": "bin/brain-prime.js",
+    "brain-progression": "bin/brain-progression.js"
   },
+  "type": "module",
   "main": "index.js",
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1",
@@ -38,6 +38,8 @@
     "@stylistic/eslint-plugin": "^5.10.0",
     "eslint": "^10.2.0",
     "globals": "^17.4.0",
-    "jiti": "^2.6.1"
+    "jiti": "^2.6.1",
+    "oxfmt": "^0.83.0",
+    "oxlint": "^1.98.0"
   }
 }
